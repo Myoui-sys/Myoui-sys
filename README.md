@@ -51,15 +51,11 @@ Gosto de transformar ideias e problemas reais em soluções digitais funcionais,
 
 ## 🎯 Áreas de Interesse
 
-* Desenvolvimento Full Stack
-* Desenvolvimento Front-End
+* Desenvolvimento de Software
 * Quality Assurance
-* Testes Automatizados
-* BDD e Gherkin
+* Automação
 * Inteligência Artificial
-* Análise de Requisitos
 * Gestão de Projetos
-* Experiência do Usuário
 
 ---
 
